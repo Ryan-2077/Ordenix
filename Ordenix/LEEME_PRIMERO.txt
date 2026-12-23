@@ -4,6 +4,6 @@ Extrae el ZIP completo en una carpeta nueva. Con Python 3.15 estándar de 64 bit
 
 El generador necesita Internet, Tkinter e Inno Setup 6.3 o posterior de la serie 6 con español. Te ofrecerá abrir la instalación de Inno si falta. Vuelve a pulsar Crear instalador al terminar. Elige dónde guardar Ordenix-Setup.exe. Las ventanas de prueba se cierran solas. Si hay un fallo de compilación busca Informe_Ordenix.txt junto al destino.
 
-Para probar desde el código usa Abrir_Ordenix.bat. Para generar el instalador desde la consola usa Crear_Instalador.bat en una carpeta limpia. Consulta README.md para más detalles.
+Para probar desde el código usa Abrir_Ordenix.bat. Para generar el instalador desde la consola usa Crear_Instalador.bat en una carpeta limpia. Consulta COMPILAR.md para más detalles.
 
 Antes de distribuir, revisa licencias y firma digital. Prueba el instalador en una cuenta de Windows nueva sin Python, sin Internet y sin privilegios de administrador. Comprueba el primer inicio, el menú Inicio, el acceso opcional, la actualización desde 1.3 y la desinstalación. Usa archivos de prueba.

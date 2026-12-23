@@ -1,13 +1,13 @@
 <div align="center">
-  <img src="media/icono.png" width="64" alt="">
+  <img src="Ordenix/media/icono.png" width="64" alt="">
   <h1>Ordenix</h1>
   <p><strong>¿En qué se fueron los últimos 50 GB de tu disco?</strong></p>
   <p>Explora tus carpetas, encuentra duplicados y decide qué conservar con la ayuda de Ori.</p>
-  <p><a href="https://github.com/Ryan-2077/Ordenix/releases/download/v1.4.0/Ordenix-Setup.exe"><strong>⬇ Descargar para Windows x64</strong></a> · <a href="https://ryan-2077.github.io/Ordenix/">Sitio web</a> · <a href="GUIA.txt">Guía rápida</a> · <a href="https://github.com/Ryan-2077/Ordenix/releases">Versiones</a></p>
+  <p><a href="https://github.com/Ryan-2077/Ordenix/releases/download/v1.4.0/Ordenix-Setup.exe"><strong>⬇ Descargar para Windows x64</strong></a> · <a href="https://ryan-2077.github.io/Ordenix/">Sitio web</a> · <a href="Ordenix/GUIA.txt">Guía rápida</a> · <a href="https://github.com/Ryan-2077/Ordenix/releases">Versiones</a></p>
   <p><sub>Versión 1.4.0 · 27,9 MB · En español · Incluye Python</sub></p>
 </div>
 
-![Mapa de almacenamiento con las carpetas ordenadas por tamaño y una conversación con Ori](media/mapa.png)
+![Mapa de almacenamiento con las carpetas ordenadas por tamaño y una conversación con Ori](Ordenix/media/mapa.png)
 
 ## Por qué hice Ordenix
 
@@ -19,7 +19,7 @@ Si es tu primera vez, te recomiendo empezar por **Mi equipo**. Cada bloque del m
 
 Prueba con «¿Qué carpeta pesa más?» y luego «¿Y la segunda?». Ori recuerda de qué estaban hablando. Pulsa **Mostrar carpeta** para localizarla en el mapa.
 
-![Ori responde que Juegos ocupa 54 GiB y Universidad 30 GiB, y destaca Universidad en el mapa](media/ori.gif)
+![Ori responde que Juegos ocupa 54 GiB y Universidad 30 GiB, y destaca Universidad en el mapa](Ordenix/media/ori.gif)
 
 Las consultas básicas funcionan en tu equipo. Si quieres usar un modelo local, puedes configurar Ollama en **Servicios** y empezar tus preguntas con `IA:`.
 
@@ -27,7 +27,7 @@ Las consultas básicas funcionan en tu equipo. Si quieres usar un modelo local, 
 
 En **Mis archivos**, marca las casillas de los elementos que te interesan. En este ejemplo, dos vídeos y la carpeta Fotos suman **1,9 GiB**. Al ordenar por tamaño, los tres siguen marcados.
 
-![Selección de dos vídeos y una carpeta, seguida de una ordenación por tamaño](media/lista.gif)
+![Selección de dos vídeos y una carpeta, seguida de una ordenación por tamaño](Ordenix/media/lista.gif)
 
 > **Un detalle útil:** las marcas se mantienen al cambiar de página y se reinician al filtrar o actualizar. Si marcas una carpeta, incluyes todo su contenido, también los archivos ocultos.
 
@@ -35,7 +35,7 @@ En **Mis archivos**, marca las casillas de los elementos que te interesan. En es
 
 | Cuadrícula en modo oscuro | Vista previa de una nota |
 |:---:|:---:|
-| [![Cuadrícula de carpetas y archivos](media/oscuro.png)](media/oscuro.png) | [![Texto de Notas.txt en el panel lateral](media/notas.png)](media/notas.png) |
+| [![Cuadrícula de carpetas y archivos](Ordenix/media/oscuro.png)](Ordenix/media/oscuro.png) | [![Texto de Notas.txt en el panel lateral](Ordenix/media/notas.png)](Ordenix/media/notas.png) |
 
 *Las capturas y los GIFs muestran Ordenix con archivos y tamaños de ejemplo. Pulsa una captura para ampliarla.*
 
@@ -73,8 +73,8 @@ El valor de `Hash` para la versión 1.4.0 debe coincidir con el siguiente. Si es
 
 [Cuéntamelo en GitHub](https://github.com/Ryan-2077/Ordenix/issues/new). Si algo falló, dime qué intentabas hacer, qué pasó y qué versión de Windows usas. Si adjuntas una captura, oculta los nombres de archivos y las rutas privadas.
 
-Para trabajar con el código necesitas Python 3.15 de 64 bits y PyQt6 en Windows. En [COMPILAR.md](COMPILAR.md) encontrarás los pasos para ejecutar las pruebas y crear el instalador.
+El código y las herramientas de compilación están en la carpeta [Ordenix](Ordenix/). Para trabajar con el código necesitas Python 3.15 de 64 bits y PyQt6 en Windows. En [COMPILAR.md](Ordenix/COMPILAR.md) encontrarás los pasos para ejecutar las pruebas y crear el instalador.
 
 ---
 
-[Ryan-2077](https://github.com/Ryan-2077) · [GNU GPL v3](LICENSE) · [Avisos de terceros](AVISOS.md)
+[Ryan-2077](https://github.com/Ryan-2077) · [GNU GPL v3](LICENSE) · [Avisos de terceros](Ordenix/AVISOS.md)
