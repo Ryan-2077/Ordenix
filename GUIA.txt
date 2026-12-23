@@ -1,0 +1,18 @@
+ORDENIX 1.4.0    |    Guía rápida para Windows x64
+
+Mi equipo muestra el espacio usado y libre. Usa el mapa para encontrar las carpetas más grandes. Puedes detener el análisis y cambiar de unidad. Los tamaños de carpetas son aproximados.
+
+En la guía de Ordenix puedes cambiar el apodo, el aspecto, el modo ligero y el análisis al abrir. Prueba a decirle a Ori «Necesito 20 GB libres» y «¿Cuánto me falta?». El asistente básico funciona localmente. Ollama y la voz son opcionales.
+
+Liberar ayuda a revisar aplicaciones, juegos y archivos. Comprueba cada sugerencia. Evita borrar carpetas del sistema o de programas. Para quitar un programa usa la configuración de Windows o su lanzador.
+
+En Mis archivos, prueba el filtro ext:pdf >1mb. Organizar muestra una vista previa de los destinos. Con Ctrl + K puedes indexar una carpeta y buscar por nombre.
+
+La papelera de Ordenix está en .ordenix-papelera dentro de cada carpeta. Para recuperar un archivo vuelve a su carpeta original. El espacio se libera al eliminar definitivamente los archivos. Esa operación es irreversible.
+
+Puedes desinstalar Ordenix desde Aplicaciones instaladas de Windows. Se conservan las papeleras y los datos locales en .ordenix dentro de tu perfil, como preferencias, historial de operaciones, inventario e índice de nombres y rutas.
+
+Novedades de la versión 1.4
+Marca las casillas de Mis archivos para seleccionar archivos y carpetas completas. Las marcas tienen prioridad sobre las filas resaltadas. Se conservan entre páginas, pero se reinician al filtrar o actualizar. Las carpetas con lecturas parciales se indican con ≥ o Incompleto. Revisa también los archivos ocultos antes de borrar.
+
+Prueba Juegos → Modo Gaming para estimar cuánto ocupan los títulos que marques. En Servicios puedes activar el recuerdo de la meta de espacio de Ori. Actividad muestra las variaciones de espacio tras un borrado definitivo. Borrar historial elimina también las mediciones locales de crecimiento.

@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv*/
+Salida/
+Portable/
+Instalador/
+build/
+dist/
+*.exe
+*.spec
+Informe_Ordenix.txt
+Compilacion_Ordenix.txt
